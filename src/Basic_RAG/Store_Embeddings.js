@@ -22,6 +22,5 @@ export const StoreEmbeddings = async (filePath, chunks, embeddings) => {
     payload: { text: chunk, filePath, paragraphIndex: idx + 1 },
   }));
 
-  console.log(`Storing embeddings... ${points.length}`);
   await client.upsert(collectionName, { points });
 };

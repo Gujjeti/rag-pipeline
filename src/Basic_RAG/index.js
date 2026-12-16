@@ -13,5 +13,5 @@ import { StoreEmbeddings } from './Store_Embeddings.js'
   const chunks = await ChunkDocument(data)
   const embeddings = await createEmbeddings(chunks);
   await StoreEmbeddings(filePath, chunks, embeddings)
-  console.log(embeddings)
+
 })();
